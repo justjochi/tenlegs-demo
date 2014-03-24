@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<title>Workspace</title>
+	<meta name="generator" content="BBEdit 10.5" />
+
+<link rel="stylesheet" type="text/css" href="pnp.css" />
+<script charset="UTF-8" type="text/javascript" src="jquery-1.11.0.min.js"></script>
+<script type="text/javascript">
+
+var my_page = (window.location.hash.substr(1)) ? window.location.hash.substr(1) : "";	
+
+$(function(){
+	$('#page').attr('src', 'images/'+my_page+'.png');
+});
+</script>
+
+</head>
+<body>
+<div class="wrapper">
+	<div class="page-image">
+		<a href="javascript:history.back();"><img id="page" src="images/transparent.gif" border="0" /></a>
+	</div>
+</div>
+</body>
+</html>

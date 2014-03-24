@@ -1,0 +1,15 @@
+body { background-color: #f0f0f0; margin: 0; height: 800px; }
+body * { font-family: "Trebuchet MS"; font-weight: 300; }
+.wrapper { margin: 0 auto; height: 800px; }
+#logo { padding: 120px 0 40px 70px; }
+#logo img { width: 220px; }
+#tenlegs { margin: 200px 0 0 70px; }
+h4 { font-size: 16px; font-weight: bold; color: #666; text-transform: uppercase; margin-left: 80px; margin-top: 50px; }
+a { color: #2b378c; }
+ul { color: #ccc; margin-top: 10px; margin-left: 21px; list-style-type: none; }
+li { font-size: 24px; line-height: 1.2; margin-top: 10px; }
+li:before { content:"› \0000a0"; }
+li a { text-decoration: none; }
+li a:hover { border-bottom: 1px solid; }
+#left { width: 33%; background-color: #fff; height: 100%; float:left; }
+#right { background-image: url(crowdfunding-x.png); background-size: cover; height: 100%; margin-left: 33%; overflow: hidden; padding-top: 70px; }
