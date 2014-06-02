@@ -5,7 +5,7 @@ body * { font-family: Arial; font-weight: 300; }
 #logo img { width: 220px; }
 #tenlegs { margin: 280px 0 0 70px; }
 h4 { font-size: 16px; font-weight: bold; color: #666; text-transform: uppercase; margin-left: 80px; margin-top: 50px; }
-a { color: #ffc627; }
+a { color: #f26531; }
 ul { color: #ccc; margin-top: 10px; margin-left: 21px; list-style-type: none; }
 li { font-size: 24px; line-height: 1.2; margin-top: 10px; }
 li:before { content:"› \0000a0"; }
