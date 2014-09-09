@@ -12,6 +12,6 @@ li:before { content:"› \0000a0"; }
 li a { text-decoration: none; }
 li a:hover { border-bottom: 1px solid; }
 #top { background-color: #fff; height: 200px; float:left; width: 100%; }
-#bottom { overflow: hidden; padding-top: 0; width: 100%; clear: both; }
+#bottom { overflow: hidden; padding-top: 0; width: 100%;  clear: both; }
 #bottom table { width: 100%; }
 #bottom td { width: 33%; vertical-align: top; }
