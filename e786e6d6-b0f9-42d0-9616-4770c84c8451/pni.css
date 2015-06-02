@@ -4,10 +4,10 @@ body * { font-family: Verdana; font-weight: 300; }
 #logo { padding: 60px 0 40px 70px; }
 #logo img {  }
 #tenlegs { margin: 340px 0 0 56%; }
-h4 { font-size: 16px; font-weight: bold; color: #666; text-transform: uppercase; margin-left: 80px; margin-top: 50px; }
+h4 { font-size: 16px; font-weight: bold; color: #666; text-transform: uppercase; margin-left: 65px; margin-top: 50px; }
 a { color: #0070ce; }
-ul { color: #ccc; margin-top: 10px; margin-left: 21px; list-style-type: none; }
-li { font-size: 24px; line-height: 1.2; margin-top: 10px; }
+ul { color: #ccc; margin-top: 10px; margin-left: 0; list-style-type: none; }
+li { font-size: 22px; line-height: 1.2; margin-top: 10px; }
 li:before { content:"› \0000a0"; }
 li a { text-decoration: none; }
 li a:hover { border-bottom: 1px solid; }
