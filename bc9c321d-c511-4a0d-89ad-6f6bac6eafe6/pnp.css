@@ -1,0 +1,6 @@
+body { margin: 0; }
+.wrapper { margin: 0 auto; position: relative; }
+.page-image { text-align:center; }
+.page-image img {  width: 100%; }
+#logo { position: absolute; padding: 10px 80px 5px 20px; background-color: white; }
+#logo img { height: 40px; }
