@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 	<meta charset="utf-8" />
-	<title>Demo</title>
+	<title>Tenlegs Demo</title>
 	<meta name="generator" content="BBEdit 10.5" />
 </head>
 
@@ -10,8 +10,26 @@
 <script charset="UTF-8" type="text/javascript" src="cheating.js"></script>
 
 <script type="text/javascript">
+	var fonts_loaded = false;
+	WebFontConfig = { google: { families: [ 'Open Sans:300', 'Open Sans:400', 'Open Sans:600', 'Open Sans:700', 'Open Sans:800' ] },
+		active: function () {
+			fonts_loaded = true;
+		}
+
+	};
+	var wf = document.createElement('script');
+	wf.src = ('https:' == document.location.protocol ? 'https' : 'http') + '://ajax.googleapis.com/ajax/libs/webfont/1/webfont.js';
+	wf.type = 'text/javascript';
+	wf.async = 'true';
+	var s = document.getElementsByTagName('script')[0];
+	s.parentNode.insertBefore(wf, s);
+</script>
+
+<link rel="stylesheet" type="text/css" href="https://s3.amazonaws.com/prd-media.tenlegs.com/networks/tenlegs/script_zip/bower_components/fontawesome/css/font-awesome.css?v=1816" />
+
+<script type="text/javascript">
 function sizeWindow() {
-	this.window.resizeTo(1000,800);
+	window.resizeTo(1000,800);
 }
 </script>
 
@@ -22,38 +40,78 @@ function sizeWindow() {
 <div id="top">
 
 	<div id="logo"><img src="images/logo-large.png"/></div>
-	<div id="tenlegs"><img src="images/tenlegs-partner-network-watermark.png" /></div>
+	<h3>Demo Agenda</h3>
 	
 </div>
 
+
+
 <div id="bottom">
-	<table>
+	<table class="three-col">
 		<tr>
 			<td>
-				<h4>Collaboration &amp; Community</h4>
+				<h4>Community</h4>
 				<ul>
-					<li><a href="page.html#member">Member</a></li>
-					<li><a href="page.html#about">About</a></li>
-					<li><a href="page.html#portfolio">Portfolio</a></li>
-					<li><a href="page.html#connections">Connections</a></li>
-					<li><a href="page.html#workspace">WorkSpace</a></li>
-					<li><a href="page.html#groups">Groups</a></li>
-					<li><a href="page.html#bulletin-board">Bulletins</a></li>
-					<li><a href="page.html#job-board">Job Board</a></li>
-					<li><a href="page.html#live-class-complement">Live Class Complement</a></li>
-					<li><a href="page.html#email-digest">Branding &ndash; Branded Notifications</a></li>
-					<li><a href="page.html#homepage">Custom Home Page</a></li>
+					<li><a href="page.html#homepage">Custom Welcome Page</a></li>
+					<li><a href="page.html#member">Member Presence</a></li>
+					<li><a href="page.html#profile">Member Profile</a></li>
+					<li><a href="page.html#portfolio">Member Portfolio</a></li>
+					<li><a href="page.html#connections">Member Connections</a></li>
+				</ul>
+			</td>
+			
+			<td>
+				<h4>Job Listing</h4>
+				<ul>
+					<li><a href="page.html#employer-profile">Employer Creates a Profile</a></li>
+					<li><a href="page.html#admin-approves-employer">Administrator Approves Employer</a></li>
+					<li><a href="page.html#employer-post">Employer Posts a Job</a></li>
+					<li><a href="page.html#admin-approves-job">Admin Approves Job</a></li>
+					<li><a href="page.html#student-job-detail">Student Job Detail</a></li>
+					<li><a href="page.html#admin-job-board">Admin Views Job Board</a></li>
+					<li><a href="page.html#internship-application">Process Intership Applications</a></li>
+					<li><a href="page.html#network-notifications">Job Notifications</a></li>
 				</ul>
 			</td>
 			<td>
-				<h4>Other Capabilities</h4>
+				<h4>Employer Engagement</h4>
 				<ul>
-					<li><a href="page.html#store">Store</a></li>
-			<!--		<li><a href="page.html#store">Integrated Giving</a></li> -->
-					<li><a href="page.html#crowdfunding">Crowdfunding</a></li>
-					<li><a href="page.html#class">Classes</a></li>
+					<li><a href="page.html#projects">Project Overview</a></li>
+					<li><a href="page.html#discussion">Discussions</a></li>
+					<li><a href="page.html#project-notification">Project Notifications</a></li>
+				</ul>				
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<h4>Events</h4>
+				<ul>
+					<li><a href="page.html#event-listing">Community Event Listing</a></li>
+					<li><a href="page.html#event-detail">Community Event Detail</a></li>
+					<li><a href="page.html#admin-create-event">Community Create an Event</a></li>
+					<li><a href="page.html#admin-pending-event">Administrator View Pending Event</a></li>
+					<li><a href="page.html#admin-event-detail">Administrator Event Detail</a></li>
+					<li><a href="page.html#admin-event-check-in">Event Check-In</a></li>
+
+					<li><a href="page.html#admin-event-listing">Administrator Event Listing</a></li>
+					<li><a href="page.html#admin-event-search">Administrator Event Search</a></li>
+
+					<li><a href="page.html#network-notifications">Community Event Email Notification</a></li>
+					<li><a href="page.html#past-event">Community Event Detail &ndash; Past Event</a></li>
+
 				</ul>
 			</td>
+			<td>
+				<h4>Continuous Learning</h4>
+				<ul>
+					<li><a href="page.html#webinars">Webinars for Ongoing Education</a></li>
+					<li><a href="page.html#webinar-for-purchase">Webinar for Purchase</a></li>
+				</ul>
+			</td>
+			<td style="vertical-align:bottom">
+				<div id="tenlegs"><img src="images/powered-by-tenlegs.png" /></div>
+			</td>
+		
 		</tr>
 	</table>
 </div>
