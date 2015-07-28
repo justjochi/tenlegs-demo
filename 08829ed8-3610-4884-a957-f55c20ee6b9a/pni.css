@@ -5,7 +5,7 @@ body * { font-family: OpenSans; font-weight: 300; }
 #logo img {  }
 #tenlegs { margin: 40px 13% 0 0; float: right; }
 h4 { font-size: 16px; font-weight: bold; color: #666; margin: 50px 10px 15px 40px; }
-a { color: #87af19; }
+a { color: #fd6400; }
 ul { color: #333; margin-top: 10px; margin-left: 0; list-style-type: none; }
 li { font-size: 18px; line-height: 1.2; margin-top: 10px; }
 li:before { content: "\f058 "; font-family: FontAwesome; font-size: 13px; vertical-align: 12%; }
