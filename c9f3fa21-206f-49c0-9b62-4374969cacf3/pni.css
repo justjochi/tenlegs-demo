@@ -1,0 +1,18 @@
+a { color: #580f8b; }
+body { background-color: #f0f0f0; margin: 0; height: 800px; }
+body * { font-family: OpenSans; font-weight: 300; }
+.wrapper { margin: 0 auto; height: 800px; }
+#logo { padding: 60px 0 40px 30px; float: left; }
+#logo img { width: 100%; }
+#tenlegs { margin: 40px 13% 0 0; float: right; }
+h4 { font-size: 16px; font-weight: bold; color: #666; margin: 50px 10px 15px 40px; }
+ul { color: #333; margin-top: 10px; margin-left: 0; list-style-type: none; }
+li { font-size: 18px; line-height: 1.2; margin-top: 10px; }
+li:before { content: "\f058 "; font-family: FontAwesome; font-size: 13px; vertical-align: 12%; }
+li a { text-decoration: none; margin-left: 6px; }
+li a:hover { border-bottom: 1px solid; }
+#top { background-color: #fff; height: 130px; float:left; width: 100%; }
+#top h3 { font-size: 36px; font-weight: bold;   margin-top: 60px;  float: right;  margin-right: 16%; }
+#bottom { overflow: hidden; padding-top: 0; width: 100%;  clear: both; }
+#bottom table { width: 100%; }
+#bottom td { width: 33%; vertical-align: top; }
