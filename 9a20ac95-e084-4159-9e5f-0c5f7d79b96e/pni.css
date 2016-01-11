@@ -1,0 +1,26 @@
+a { color: #510000; }
+body { background-color: #f0f0f0; margin: 0; height: 800px; }
+body * { font-family: OpenSans; font-weight: 300; }
+.wrapper { margin: 0 auto; height: 800px; }
+#logo { padding: 40px 0 40px 30px; float: left; }
+#logo img { width: 100%; }
+#tenlegs { margin: 40px 5% 10px 0; float: right; }
+h4 { font-size: 24px; color: #000; margin: 30px 10px 15px 0; line-height: 1.2; }
+ul { color: #333; margin-top: 10px; margin-left: 0; list-style-type: none; padding-left: 0; }
+li { font-size: 18px; line-height: 1.2; margin-top: 10px; padding-left: 2px; }
+li:before { content: "\f105 "; font-family: FontAwesome; font-size: 13px; vertical-align: 12%; }
+li a { text-decoration: none; margin-left: 15px; }
+li a:hover { border-bottom: 1px solid; }
+#top { background-color: #fff; height: 160px; float:left; width: 100%; }
+#top h3 { font-size: 36px; margin-top: 30px; margin-left: 2em; float: left; }
+#bottom { overflow: hidden; padding: 1em 3em; width: 90%; clear: both; display: table-row; vertical-align: top; }
+#bottom table { width: 100%; }
+#bottom td { width: 33%; vertical-align: top; }
+
+.badge { display: none; font-size:11px; border-radius:2px; color:#fff; padding: 1px 6px; background-color: #333; font-weight: bold; }
+.not-started { background-color: red; }
+.partial { background-color: orange; }
+.complete { background-color: green; display: none; }
+
+#bottom div { width: 25em; float: left; padding-left: 2em; }
+.index { display: none; }
