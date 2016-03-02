@@ -32,7 +32,7 @@ aside { background-color: transparent; position: absolute; top:0; bottom:0; widt
 section { background-color: #fff; position: absolute; top:0; right:-84%; left: 100%; bottom:0; overflow: auto; border-left: .1rem solid #111; }
 #launcher { background-color: #fff; position: absolute; top: 0; right: 16%; bottom: 0; left: 0; float: left; }
 #launcher header { }
-#launcher h1 { line-height: .5; position: absolute; top: 40%; left:50%; transform: translate(-50%, -50%); text-transform: none; text-align: center; }
+#launcher h1 { line-height: .5; position: absolute; top: 40%; left:50%; transform: translate(-50%, -50%); text-transform: none; text-align: center; width: 60rem; }
 #launcher h1 .demo_title { font-size: 4rem; }
 
 #launcher_linkback { text-decoration: none; }
