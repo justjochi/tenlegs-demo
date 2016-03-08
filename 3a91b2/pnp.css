@@ -39,5 +39,6 @@ section { background-color: #fff; position: absolute; top:0; right:-80%; left: 1
 #logo_container { position: absolute; top: 5px; width: 15%; background-color: #f5f8fa; }
 #overlay_logo { width: 100%; }
 #gs_logo { position: absolute; bottom: 1rem; left: 1rem; width: 8rem; border: 0; }
+#school_logo { margin-bottom: 2rem; }
 
 /* #page { -webkit-filter: hue-rotate(90deg); }  */
