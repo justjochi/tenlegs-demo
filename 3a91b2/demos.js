@@ -50,6 +50,36 @@ var launcher = {
 		"user_image": "miranda-robin-mitchell.jpg",
 		"school_url": "university.edu"
 	},
+	"7361a7": { // Sarah Lawrence
+		"demo_title": "Demo",
+		"modules": {
+			"overview": "Overview",
+			"student-community": "Student Community",
+			"employer-management": "Employer Management",
+			"job-board": "Job Board",
+			"career-counseling": "Career Counseling &amp; Walk-Ins",
+			"career-services-webinars": "Career Services Webinars",
+			"internship-approvals": "Internship/Experiential Approval",
+			"career-events-management": "Career Events Management",
+			"alumni-services": "Alumni Services &amp; Engagement",
+			"discussion-forums": "Discussion Forums",
+			"bulletin-board": "Bulletin Board",
+			"groups": "Groups",
+			"data-and-analytics": "Administrator Data &amp; Analytics",
+			"project-engagement": "Project Engagement"
+		},
+		"root_name": "university",
+		"long_name": "University",
+		"short_name": "U",
+		"logo_image": "university.png",
+		"brand_color": "#66001b",
+		"occupation": "Major: Computer Science",
+		"location": "New York, NY",
+		"is_school": 0,
+		"user_name": "Miranda Kelley",
+		"user_image": "miranda-robin-mitchell.jpg",
+		"school_url": "university.edu"
+	},
 	"7a7a1a": { // Sarah Lawrence
 		"demo_title": "Demo",
 		"modules": {
