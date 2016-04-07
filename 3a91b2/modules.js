@@ -28,7 +28,10 @@ var demo_content = {
 		"title": "Employer Management",
 		"pages": {
 			"employer-creates-profile": "Employer Creates a Profile",
-			"admin-employer-approval": "Admin Approves Employer",
+			"admin-contact-listing": "Admin Views Contact Listing",
+			"admin-employer-approval": "Admin Reviews Employer",
+			"admin-employer-company-match": "Admin Matches Company",
+			"admin-employer-profile": "Admin Views Employer Contact",
 			"multiple-employer-contacts": "Multiple Employer Accounts",
 			"employer-posts-job": "Employer Posts a Job",
 			"admin-approves-job": "Admin Approves Job",
@@ -45,7 +48,7 @@ var demo_content = {
 			"admin-event-detail": "Admin Event Detail",
 			"admin-event-listing": "Admin Event Listing",
 			"admin-event-search": "Admin Event Search",
-			"email-digest": "Event Email Notification",
+			"email-digest": "Event Email Notifications",
 			"past-event": "Past Event Detail"
 		}
 	},
@@ -63,8 +66,12 @@ var demo_content = {
 		"title": "Student Community",
 		"pages": {
 			"home": "Custom Welcome Page",
-			"student-network-home": "Student Network Home",
-			"stream": "Network Activity",
+
+			"student-network-home": "Network Home", <!-- todo -->
+			"student-announcements": "Announcements", <!-- todo -->
+			"email-digest": "Email Notifications", <!-- todo -->
+			"activity": "Network Activity",
+
 			"directory-with-filters": "Member Directory",
 			"profile": "Member Profile",
 			"portfolio": "Member Portfolio",
@@ -134,9 +141,11 @@ var demo_content = {
 	"alumni-community": {
 		"title": "Community Engagement &amp; Giving",
 		"pages": {
-			"home": "Custom Welcome Page",
-			"student-network-home": "Network Home",
-			"stream": "Network Activity",
+			"home": "Network Welcome Page",
+			"alumni-network-home": "Network Home",
+			"alumni-announcements": "Announcements",
+			"alumni-email-digest": "Email Notifications",
+			"activity": "Network Activity",
 			"directory-with-filters": "Member Directory",
 			"profile": "Member Profile",
 			"portfolio": "Member Portfolio",
@@ -156,7 +165,7 @@ var demo_content = {
 			"admin-event-listing": "Admin Event Listing",
 			"admin-event-detail": "Admin Event Detail",
 			"admin-event-search": "Admin Event Search",
-			"email-digest": "Event Email Notification",
+			"email-digest": "Event Email Notifications",
 			"past-event": "Past Event Detail"
 		}
 	},
