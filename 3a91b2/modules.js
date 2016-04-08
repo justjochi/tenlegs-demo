@@ -66,12 +66,10 @@ var demo_content = {
 		"title": "Student Community",
 		"pages": {
 			"home": "Custom Welcome Page",
-
-			"student-network-home": "Network Home", <!-- todo -->
-			"student-announcements": "Announcements", <!-- todo -->
-			"email-digest": "Email Notifications", <!-- todo -->
+			"student-network-home": "Network Home",
+			"student-announcements": "Announcements",
+			"email-digest": "Email Notifications",
 			"activity": "Network Activity",
-
 			"directory-with-filters": "Member Directory",
 			"profile": "Member Profile",
 			"portfolio": "Member Portfolio",
