@@ -51,7 +51,7 @@ var launcher = {
 		"user_image": "miranda-robin-mitchell.jpg",
 		"school_url": "university.edu"
 	},
-	"7361a7": { // Sarah Lawrence
+	"7361a7": { // Generic Full Package
 		"demo_title": "Demo",
 		"modules": {
 			"overview": "Overview",
@@ -59,9 +59,9 @@ var launcher = {
 			"employer-management": "Employer Management",
 			"job-board": "Job Board",
 			"career-counseling": "Career Counseling &amp; Walk-Ins",
-			"career-services-webinars": "Career Services Webinars",
+			"career-services-webinars": "Webinars",
 			"internship-approvals": "Internship/Experiential Approval",
-			"career-events-management": "Career Events Management",
+			"career-events-management": "Events Management",
 			"alumni-services": "Alumni Services &amp; Engagement",
 			"discussion-forums": "Discussion Forums",
 			"bulletin-board": "Bulletin Board",

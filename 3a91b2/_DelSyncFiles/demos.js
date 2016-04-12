@@ -34,6 +34,7 @@ var launcher = {
 			"alumni-career-counseling": "Alumni Career Counseling",
 			"alumni-webinars": "Webinars",
 			"alumni-discussion-forums": "Alumni Discussion Forums",
+			"groups": "Groups",
 			"alumni-career-services": "Alumni Career Services",
 			"alumni-project-engagement": "Project Engagement",
 			"alumni-data-and-analytics": "Administrator Data &amp; Analytics"
