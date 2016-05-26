@@ -6,10 +6,18 @@ var demo_content = {
 			"introduction": "Introduction",
 			"broad-engagement": "Engages School Community",
 			"platform-overview": "Platform Overview",
-			"complements-lms-sis": "Complements LMS &amp; SIS",
+		//	"complements-lms-sis": "Complements LMS &amp; SIS",
 			"platform-highlights": "Platform Highlights",
 			"case-studies": "Case Studies",
 			"key-capabilities": "Key Capabilities"
+		}
+	},
+	"pwc-overview": {
+		"title": "Overview",
+		"pages": {
+			"pwc-introduction": "Introduction",
+			"pwc-broad-engagement": "Engages School Community",
+			"pwc-platform-overview": "Platform Overview"
 		}
 	},
 
@@ -24,9 +32,20 @@ var demo_content = {
 			"email-digest": "Job Notifications in Email"
 		}
 	},
+	"pwc-job-board": {
+		"title": "Job Board",
+		"pages": {
+			"pwc-job-board": "Job Board",
+			"pwc-job-detail": "Job Detail",
+			"pwc-admin-approves-job": "Admin Approves Job",
+			"pwc-email-digest": "Job Notifications in Email"
+		}
+	},
+
 	"employer-management": {
 		"title": "Employer Management",
 		"pages": {
+			"employer-home": "Employer Communication",
 			"employer-creates-profile": "Employer Creates a Profile",
 			"admin-contact-listing": "Admin Views Contact Listing",
 			"admin-employer-approval": "Admin Reviews Employer",
@@ -39,27 +58,41 @@ var demo_content = {
 		}
 	},
 	"career-events-management": {
-		"title": "Career Events Management",
+		"title": "Events Management",
 		"pages": {
 			"event-listing": "Community Event Listing",
 			"event-detail": "Community Event Detail",
-			"admin-create-event": "Community Create an Event",
-			"admin-pending-event": "Admin View Pending Event",
-			"admin-event-detail": "Admin Event Detail",
 			"admin-event-listing": "Admin Event Listing",
-			"admin-event-search": "Admin Event Search",
+			"admin-event-detail": "Admin Event Detail",
+			"admin-create-event": "Admin Create an Event",
 			"email-digest": "Event Email Notifications",
 			"past-event": "Past Event Detail"
 		}
 	},
-	"career-counseling": {
-		"title": "Career Counseling &amp; Walk-Ins",
+	"pwc-events-management": {
+		"title": "Events Management",
 		"pages": {
-			"advising-student-appointment": "Student Appointment Booking",
-			"advising-remote-appointment-booked": "Remote Service via Skype/Google/FaceTime",
-			"advising-note-list": "Notes History (Counselor)",
-			"advising-new-note": "Counselor New Note",
-			"student-job-detail": "Get Resume Reviewed"
+			"pwc-event-listing": "Community Event Listing",
+			"pwc-event-detail": "Community Event Detail",
+			"pwc-admin-create-event": "Community Create an Event",
+			"pwc-admin-pending-event": "Admin View Pending Event",
+			"pwc-admin-event-detail": "Admin Event Detail",
+			"pwc-admin-event-listing": "Admin Event Listing",
+			"pwc-admin-event-search": "Admin Event Search",
+			"pwc-email-digest": "Event Email Notifications",
+			"pwc-past-event": "Past Event Detail"
+		}
+	},
+
+	"career-counseling": {
+		"title": "Career Advising",
+		"pages": {
+			"student-available-appointments": "Student Available Appointments",
+			"student-book-appointment": "Student Books Appointment",
+			"student-upcoming-appointments": "Student Booked Appointments",
+			"advisor-upcoming-appointments": "Advisor Upcoming Appointments",
+			"record-advising-outcome": "Advisor Record Outcome & Notes",
+			"advisor-copy-schedule": "Advisor Copy Schedule"
 		}
 	},
 	"student-community": {
@@ -67,15 +100,33 @@ var demo_content = {
 		"pages": {
 			"home": "Custom Welcome Page",
 			"student-network-home": "Network Home",
-			"student-announcements": "Announcements",
+			"announcements": "Announcements",
 			"email-digest": "Email Notifications",
-			"activity": "Network Activity",
 			"directory-with-filters": "Member Directory",
 			"profile": "Member Profile",
+			"profile-manager": "Profile Manager",
+			"create-shareable-profile": "Create Shareable Profile",
 			"portfolio": "Member Portfolio",
 			"connections": "Member Connections",
 			"mentoring-settings": "Mentoring Settings for Alumni",
-			"mentor-profile": "Student Requests Mentoring"
+			"mentor-profile": "Student Requests Mentoring",
+			"mentoring-connections": "Student Views Mentor Connections",
+			"mentoring-discussion": "Student/Mentor Communication"
+		}
+	},
+	"pwc-community": {
+		"title": "Community",
+		"pages": {
+			"pwc-home": "Custom Welcome Page",
+			"pwc-network-home": "Network Home",
+			"pwc-announcements": "Announcements",
+			"pwc-email-digest": "Email Notifications",
+			"pwc-directory-with-filters": "Member Directory",
+			"pwc-profile": "Member Profile",
+			"pwc-portfolio": "Member Portfolio",
+			"pwc-connections": "Member Connections",
+			"pwc-mentoring-settings": "Member Mentoring Settings",
+			"pwc-mentor-profile": "Member Requests Mentoring"
 		}
 	},
 	"career-services-webinars": {
@@ -86,6 +137,15 @@ var demo_content = {
 			"webinar-payment": "Webinar Payment &amp; Validation"
 		}
 	},
+	"pwc-webinars": {
+		"title": "Webinars",
+		"pages": {
+			"pwc-webinar-listing": "Webinar Content Listing",
+			"pwc-webinar-detail": "Webinar Content",
+			"pwc-webinar-payment": "Webinar Payment &amp; Validation"
+		}
+	},
+
 	"internship-approvals": {
 		"title": "Internship/Experiential Approval",
 		"pages": {
@@ -120,6 +180,19 @@ var demo_content = {
 			"project-notification": "Project Notifications"
 		}
 	},
+	"pwc-project-engagement": {
+		"title": "Project Engagement",
+		"pages": {
+			"pwc-project-listing": "Project Listing",
+			"pwc-projects": "Project Overview",
+			"pwc-discussion": "Discussion",
+			"pwc-tasks": "Project Tasks",
+			"pwc-new-discussion": "New Discussion",
+			"pwc-members": "Member Management",
+			"pwc-privacy": "Privacy Settings",
+			"pwc-project-notification": "Project Notifications"
+		}
+	},
 	"alumni-services": {
 		"title": "Alumni Services &amp; Engagement",
 		"pages": {
@@ -134,6 +207,13 @@ var demo_content = {
 			"forums-discussion-detail": "Engage In Open Discussion"
 		}
 	},
+	"pwc-discussion-forums": {
+		"title": "Discussion Forums",
+		"pages": {
+			"pwc-forums-browse": "Browse &amp; Search Forums",
+			"pwc-forums-discussion-detail": "Engage In Open Discussion"
+		}
+	},
 
 	// Alumni
 	"alumni-community": {
@@ -141,11 +221,12 @@ var demo_content = {
 		"pages": {
 			"home": "Network Welcome Page",
 			"alumni-network-home": "Network Home",
-			"alumni-announcements": "Announcements",
+			"announcements": "Announcements",
 			"alumni-email-digest": "Email Notifications",
-			"activity": "Network Activity",
 			"directory-with-filters": "Member Directory",
 			"profile": "Member Profile",
+			"profile-manager": "Profile Manager",
+			"create-shareable-profile": "Create Shareable Profile",
 			"portfolio": "Member Portfolio",
 			"connections": "Member Connections",
 			"mentoring-settings": "Mentoring Settings for Alumni",
@@ -153,27 +234,27 @@ var demo_content = {
 			"alumni-giving": "Alumni Giving"
 		}
 	},
-	"alumni-events-management": {
-		"title": "Alumni Events Management",
+	"network-events-management": {
+		"title": "Events Management",
 		"pages": {
-			"event-listing": "Community Event Listing",
-			"admin-create-event": "Community Create an Event",
-			"admin-pending-event": "Admin View Pending Event",
-			"event-detail": "Community Event Detail",
-			"admin-event-listing": "Admin Event Listing",
-			"admin-event-detail": "Admin Event Detail",
-			"admin-event-search": "Admin Event Search",
+			"network-events-listing": "Community Event Listing",
+			"network-admin-event-create": "Admin Creates an Event",
+			"network-event-detail": "Community Event Detail",
+			"network-admin-event-listing": "Admin Event Listing",
+			"network-admin-event-detail": "Admin Event Detail",
 			"email-digest": "Event Email Notifications",
-			"past-event": "Past Event Detail"
+			"network-event-detail-past": "Past Event Detail"
 		}
 	},
 	"alumni-career-counseling": {
 		"title": "Alumni Career Counseling",
 		"pages": {
-			"advising-student-appointment": "Appointment Booking",
-			"advising-remote-appointment-booked": "Remote Service via Skype/Google/FaceTime",
-			"advising-note-list": "Notes History (Counselor)",
-			"advising-new-note": "Counselor New Note"
+			"student-available-appointments": "View Available Appointments",
+			"student-book-appointment": "Books Appointment",
+			"student-upcoming-appointments": "View Booked Appointments",
+			"advisor-upcoming-appointments": "Advisor View Upcoming Appointments",
+			"record-advising-outcome": "Advisor Record Outcome & Notes",
+			"advisor-copy-schedule": "Advisor Copy Schedule"
 		}
 	},
 	"alumni-webinars": {
@@ -234,6 +315,15 @@ var demo_content = {
 			"bulletin-form": "Post a Bulletin"
 		}
 	},
+	"pwc-bulletin-board": {
+		"title": "Bulletin Board",
+		"pages": {
+			"pwc-bulletin-listing": "Bulletin Board Listing",
+			"pwc-bulletin-detail": "Bulletin Detail",
+			"pwc-bulletin-form": "Post a Bulletin"
+		}
+	},
+
 	"groups": {
 		"title": "Groups",
 		"pages": {
