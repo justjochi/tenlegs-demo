@@ -104,6 +104,7 @@ var demo_content = {
 			"email-digest": "Email Notifications",
 			"directory-with-filters": "Member Directory",
 			"profile": "Member Profile",
+			"profile-edit": "Profile Editor",
 			"profile-manager": "Profile Manager",
 			"create-shareable-profile": "Create Shareable Profile",
 			"portfolio": "Member Portfolio",
@@ -129,12 +130,11 @@ var demo_content = {
 			"pwc-mentor-profile": "Member Requests Mentoring"
 		}
 	},
-	"career-services-webinars": {
-		"title": "Career Services Webinars",
+	"career-services-resources": {
+		"title": "Career Services Resources",
 		"pages": {
-			"webinar-listing": "Webinar Content Listing",
-			"webinar-detail": "Webinar Content",
-			"webinar-payment": "Webinar Payment &amp; Validation"
+			"student-resources-listing": "Resources Listing",
+			"admin-resources-listing": "Admin Resources Listing"
 		}
 	},
 	"pwc-webinars": {
@@ -225,6 +225,7 @@ var demo_content = {
 			"alumni-email-digest": "Email Notifications",
 			"directory-with-filters": "Member Directory",
 			"profile": "Member Profile",
+			"profile-edit": "Profile Editor",
 			"profile-manager": "Profile Manager",
 			"create-shareable-profile": "Create Shareable Profile",
 			"portfolio": "Member Portfolio",
@@ -258,11 +259,10 @@ var demo_content = {
 		}
 	},
 	"alumni-webinars": {
-		"title": "Webinars",
+		"title": "Resources",
 		"pages": {
-			"webinar-listing": "Webinar Content Listing",
-			"webinar-detail": "Webinar Content",
-			"webinar-payment": "Webinar Payment &amp; Validation"
+			"student-resources-listing": "Resource Listing",
+			"admin-resources-listing": "Admin Resource Listing"
 		}
 	},
 	"alumni-discussion-forums": {

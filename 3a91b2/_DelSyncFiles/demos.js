@@ -7,7 +7,7 @@ var launcher = {
 			"employer-management": "Employer Management",
 			"job-board": "Job Board",
 			"career-counseling": "Career Advising",
-			"career-services-webinars": "Career Services Webinars",
+			"career-services-resources": "Career Services Resources",
 			"internship-approvals": "Internship/Experiential Approval",
 			"career-events-management": "Career Events Management",
 			"data-and-analytics": "Administrator Data &amp; Analytics",
