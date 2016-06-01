@@ -11,6 +11,7 @@ var launcher = {
 			"internship-approvals": "Internship/Experiential Approval",
 			"career-events-management": "Career Events Management",
 			"data-and-analytics": "Administrator Data &amp; Analytics",
+			"interviews": "Interview Setup",
 			"project-engagement": "Project Engagement"
 		},
 		"root_name": "university",
@@ -37,6 +38,7 @@ var launcher = {
 			"groups": "Groups",
 			"alumni-career-services": "Alumni Career Services",
 			"alumni-project-engagement": "Project Engagement",
+			"interviews": "Interview Setup",
 			"alumni-data-and-analytics": "Administrator Data &amp; Analytics"
 		},
 		"root_name": "university",
@@ -66,6 +68,7 @@ var launcher = {
 			"discussion-forums": "Discussion Forums",
 			"bulletin-board": "Bulletin Board",
 			"groups": "Groups",
+			"interviews": "Interview Setup",
 			"data-and-analytics": "Administrator Data &amp; Analytics",
 			"project-engagement": "Project Engagement"
 		},

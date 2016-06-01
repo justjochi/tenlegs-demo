@@ -32,6 +32,19 @@ var demo_content = {
 			"email-digest": "Job Notifications in Email"
 		}
 	},
+
+	"interviews": {
+		"title": "Interviews",
+		"pages": {
+			"int-1": "Admin Room Setup",
+			"int-2": "Employer Apply to Interview",
+			"int-3": "Admin Assign Rooms",
+			"int-4": "Employer Setup Interview Slots",
+			"int-5": "Student Apply for Interviews",
+			"int-6": "Employer Review Applicants",
+			"int-7": "Student Books Interview"
+		}
+	},
 	"pwc-job-board": {
 		"title": "Job Board",
 		"pages": {

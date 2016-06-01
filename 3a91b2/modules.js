@@ -271,7 +271,7 @@ var demo_content = {
 			"advisor-copy-schedule": "Advisor Copy Schedule"
 		}
 	},
-	"alumni-webinars": {
+	"alumni-resources": {
 		"title": "Resources",
 		"pages": {
 			"student-resources-listing": "Resource Listing",
