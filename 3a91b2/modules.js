@@ -3,13 +3,13 @@ var demo_content = {
 	"overview": {
 		"title": "Overview",
 		"pages": {
-			"introduction": "Introduction",
-			"broad-engagement": "Engages School Community",
-			"platform-overview": "Platform Overview",
-		//	"complements-lms-sis": "Complements LMS &amp; SIS",
-			"platform-highlights": "Platform Highlights",
-			"case-studies": "Case Studies",
-			"key-capabilities": "Key Capabilities"
+			"overview-cover": "Introduction",
+			"overview-platform-overview": "Platform Overview",
+			"overview-platform-capabilities": "Platform Capabilities",
+			"overview-broad-engagement": "Engages School Community",
+			"overview-platform-highlights": "Platform Highlights",
+			"overview-key-capabilities": "Key Benefits",
+			"overview-case-studies": "Case Studies"
 		}
 	},
 	"pwc-overview": {
@@ -36,13 +36,13 @@ var demo_content = {
 	"interviews": {
 		"title": "Interviews",
 		"pages": {
-			"int-1": "Admin Room Setup",
-			"int-2": "Employer Apply to Interview",
-			"int-3": "Admin Assign Rooms",
-			"int-4": "Employer Setup Interview Slots",
-			"int-5": "Student Apply for Interviews",
-			"int-6": "Employer Review Applicants",
-			"int-7": "Student Books Interview"
+			"admin-room-setup": "Admin Room Setup",
+			"employer-apply-to-interview": "Employer Apply to Interview",
+			"admin-assign-rooms": "Admin Assign Rooms",
+			"employer-setup-interview-slots": "Employer Setup Interview Slots",
+			"student-apply-for-interviews": "Student Apply for Interviews",
+			"employer-review-applicants": "Employer Review Applicants",
+			"student-books-interview": "Student Books Interview"
 		}
 	},
 	"pwc-job-board": {
@@ -146,8 +146,12 @@ var demo_content = {
 	"career-services-resources": {
 		"title": "Career Services Resources",
 		"pages": {
-			"student-resources-listing": "Resources Listing",
-			"admin-resources-listing": "Admin Resources Listing"
+			"create-resource-section": "Admin Create Resource Section",
+			"empty-resource-section": "Admin Resource Section Ready",
+			"create-resource": "Admin Create Resource",
+			"preview-resource": "Preview Resource",
+			"admin-resources-listing": "Admin Resources Listing",
+			"student-resources-listing": "Student Resources Listing"
 		}
 	},
 	"pwc-webinars": {
