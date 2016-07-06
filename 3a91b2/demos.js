@@ -10,6 +10,7 @@ var launcher = {
 			"career-services-resources": "Career Services Resources",
 			"internship-approvals": "Internship/Experiential Approval",
 			"career-events-management": "Career Events Management",
+			"mentoring": "Mentoring",
 			"data-and-analytics": "Administrator Data &amp; Analytics",
 			"interviews": "Interview Setup",
 			"project-engagement": "Project Engagement"
@@ -37,6 +38,7 @@ var launcher = {
 			"alumni-discussion-forums": "Alumni Discussion Forums",
 			"groups": "Groups",
 			"alumni-career-services": "Alumni Career Services",
+			"mentoring": "Mentoring",
 			"alumni-project-engagement": "Project Engagement",
 			"interviews": "Interview Setup",
 			"alumni-data-and-analytics": "Administrator Data &amp; Analytics"
@@ -65,6 +67,7 @@ var launcher = {
 			"internship-approvals": "Internship/Experiential Approval",
 			"network-events-management": "Events Management",
 			"alumni-services": "Alumni Services &amp; Engagement",
+			"mentoring": "Mentoring",
 			"discussion-forums": "Discussion Forums",
 			"bulletin-board": "Bulletin Board",
 			"groups": "Groups",

@@ -121,9 +121,14 @@ var demo_content = {
 			"profile-manager": "Profile Manager",
 			"create-shareable-profile": "Create Shareable Profile",
 			"portfolio": "Member Portfolio",
-			"connections": "Member Connections",
-			"mentoring-settings": "Mentoring Settings for Alumni",
-			"mentor-profile": "Student Requests Mentoring",
+			"connections": "Member Connections"
+		}
+	},
+	"mentoring": {
+		"title": "Mentoring",
+		"pages": {
+			"mentoring-settings": "Mentoring Settings",
+			"mentor-profiles": "Student Requests Mentoring",
 			"mentoring-connections": "Student Views Mentor Connections",
 			"mentoring-discussion": "Student/Mentor Communication"
 		}
