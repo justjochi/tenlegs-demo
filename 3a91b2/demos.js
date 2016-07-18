@@ -1,4 +1,24 @@
 var launcher = {
+	"3741f9": { // Generic Mentoring
+		"demo_title": "Mentorship Demo",
+		"modules": {
+			"overview": "Overview",
+			"student-community": "Student Community",
+			"mentoring": "Mentoring",
+			"bulletin-board": "Bulletin Board"
+		},
+		"root_name": "university",
+		"long_name": "University",
+		"short_name": "U",
+		"logo_image": "university.png",
+		"brand_color": "#66001b",
+		"occupation": "Major: Computer Science",
+		"location": "New York, NY",
+		"is_school": 0,
+		"user_name": "Miranda Kelley",
+		"user_image": "miranda-robin-mitchell.jpg",
+		"school_url": "university.edu"
+	},
 	"3a91b2": { // Generic Career Services
 		"demo_title": "Career Services Demo",
 		"modules": {
