@@ -127,10 +127,37 @@ var demo_content = {
 	"mentoring": {
 		"title": "Mentoring",
 		"pages": {
+			/*
 			"mentoring-settings": "Mentoring Settings",
 			"mentor-profiles": "Student Requests Mentoring",
 			"mentoring-connections": "Student Views Mentor Connections",
-			"mentoring-discussion": "Student/Mentor Communication"
+			"mentoring-discussion": "Student/Mentor Communication",
+			*/
+
+			"mentor-enters": "Mentor Enters the Platform", // (page 3 of pdf)
+			"mentor-registers": "Mentor Registers", // (page 4 of pdf)
+			"mentor-pending-profile": "Mentor Profile is Pending", // (page 5 of pdf)
+			"mentor-approved": "Mentor is Approved &amp; Listed", // (page 11 of pdf)
+			"mentor-edits-profile": "Mentor Edits Own Profile", // [NEW PAGE?]
+
+			"mentee-enters": "Mentee Enters the Platform", // (page 9 of pdf)
+			"mentee-searches": "Mentee Searches Mentors", // (page 11 of the pdf)
+			"mentee-sends-request": "Mentee Sends Mentoring Request", // (page 12 of pdf)
+			"mentee-request-pending": "Mentee Request is Pending", // (page 13 of the pdf)
+			"mentee-connections": "Mentee Sees Connections (?)", // (older connections are listed there as well) [NEW PAGE?]
+
+			"mentor-sees-request": "Mentor Sees the Request", // (page 16 of pdf)
+			"mentor-sends-message": "Mentor Sends Message to Mentee", // (page 19 of pdf)
+			"mentee-replies": "Mentees Replies to Message", // (page 23 of pdf)
+			"mentor-approves": "Mentor Approves Connection", // (page 32 of pdf)
+			"mentor-sees-connections": "Mentor Sees Connections", // (2 current, 1 past connection) [NEW PAGE?]
+
+			"admin-mentor-list": "Admin Views Mentor List", // (page 49 of pdf)
+			"admin-mentee-list": "Admin Views Mentee List", // (page 53 of pdf)
+			"admin-removes-mentor": "Admin Removes Mentor", // (page 51 of the pdf)
+			"admin-messages-mentor-mentee": "Admin Messages Mentor &amp; Mentee" // (page 45 of the pdf)
+
+
 		}
 	},
 	"pwc-community": {

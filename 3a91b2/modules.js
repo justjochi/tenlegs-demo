@@ -144,7 +144,7 @@ var demo_content = {
 			"mentee-searches": "Mentee Searches Mentors", // (page 11 of the pdf)
 			"mentee-sends-request": "Mentee Sends Mentoring Request", // (page 12 of pdf)
 			"mentee-request-pending": "Mentee Request is Pending", // (page 13 of the pdf)
-			"mentee-connections": "Mentee Sees Connections (?)", // (older connections are listed there as well) [NEW PAGE?]
+			"mentee-connections": "Mentee Sees Connections", // (older connections are listed there as well) [NEW PAGE?]
 
 			"mentor-sees-request": "Mentor Sees the Request", // (page 16 of pdf)
 			"mentor-sends-message": "Mentor Sends Message to Mentee", // (page 19 of pdf)
