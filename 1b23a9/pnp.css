@@ -1,0 +1,44 @@
+body { margin: 0; background-color: #333; }
+.wrapper { margin: 0 auto; position: relative; }
+.page-image { text-align:center; }
+.page-image img {  width: 100%; display: block; position: absolute; }
+.page-image .page { }
+#logo { position: absolute; padding: 7px 50px 5px 20px; background-color: white; }
+#logo img { height: 40px; }
+
+#subnav ul { list-style-type: none; padding-left: 1.5rem; }
+#subnav li { margin-bottom: 1rem; }
+aside li a.active { font-weight: bold; color: #f9f9f9; pointer-events: none; cursor: default; }
+aside li a.active .fa { color: #f9f9f9; }
+
+aside a, aside a:visited { color: #999; padding: .5rem 0; }
+aside a { text-decoration: none; }
+aside nav a .fa { color: #333; margin-left: .2rem; }
+aside a:hover, aside a:hover .fa { color: #fff;  }
+
+h1 { text-transform: uppercase; font-size: .95rem; margin: 1rem 1rem 4rem 1rem; font-weight: 300; color: #ccc; letter-spacing: .02rem; }
+h3 { margin-bottom: 1.5rem; color: #ccc; font-weight: 300; font-size: 1.6rem; margin-left: 1.5rem; margin-right: 1rem; }
+body { margin: 0; font-family: 'Open Sans', Helvetica, Arial, sans-serif; }
+.inner { position: relative; height: auto; }
+.full-height { position: absolute; top: 0; left: 0; right: 128px; bottom: 0; height: 100%;}
+
+aside.module { left:0; width: 20%; }
+section.module { right:0; left: 20%; }
+#launcher.module { right: 100%; bottom: 0; left: -80%; }
+
+/* initial state */
+aside { background-color: transparent; position: absolute; top:0; bottom:0; width: 20%; right: 0; }
+section { background-color: #fff; position: absolute; top:0; right:-80%; left: 100%; bottom:0; overflow: auto; border-left: .1rem solid #111; }
+#launcher { background-color: #fff; position: absolute; top: 0; right: 20%; bottom: 0; left: 0; float: left; }
+#launcher header { }
+#launcher h1 { line-height: .5; position: absolute; top: 40%; left:50%; transform: translate(-50%, -50%); text-transform: none; text-align: center; width: 60rem; }
+#launcher h1 .demo_title { font-size: 4rem; }
+
+#launcher_linkback { text-decoration: none; }
+
+#logo_container { position: absolute; top: 5px; width: 15%; background-color: #f5f8fa; }
+#overlay_logo { width: 100%; }
+#gs_logo { position: absolute; bottom: 1rem; left: 1rem; width: 8rem; border: 0; }
+#school_logo { margin-bottom: 2rem; }
+
+/* #page { -webkit-filter: hue-rotate(90deg); }  */
