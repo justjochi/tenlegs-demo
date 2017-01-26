@@ -62,6 +62,7 @@ var demo_content = {
 			"c-engagement-events-create": "Admin Creates an Event",
 			"c-email-digest": "Event Email Notifications",
 			"c-engagement-events-detail": "Community Event Detail",
+			"c-engagement-events-checkin": "Community Event Check-In",
 			"c-engagement-events-admin-detail": "Admin Event Detail",
 
 			"section-3": "Bulletin Board",
@@ -109,7 +110,8 @@ var demo_content = {
 			"c-sales-search": "Perform Basic Search",
 			"c-sales-filters": "Apply Filters",
 			"c-sales-messaging": "Reach Out To Contacts",
-			"c-sales-labels": "Add Labels To Contacts"
+			"c-sales-labels": "Add Labels To Contacts",
+			"c-sales-user-info": "Manage & Track User Info"
 		}
 	},
 	"c-talent": {
