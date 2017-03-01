@@ -37,7 +37,12 @@ $(function(){
 	$('#launcher_linkback').attr('href', '#' + demo_tag);
 	$('aside h1 a').html("");
 	$.each(modules, function(module_tag, module_title) {
-		var default_page = Object.keys(demo_content[module_tag].pages)[0];
+		for (i = 0; i < Object.keys(demo_content[module_tag].pages).length; i++) {
+			if (!Object.keys(demo_content[module_tag].pages)[i].match(/^section/)) {
+				var default_page = Object.keys(demo_content[module_tag].pages)[i];
+				break;
+			}
+		}
 		$("#subnav ul").append("<li><a class='launch' href='#" + demo_tag + "' data-module='" + module_tag + "' data-default_page='" + default_page + "'>" + module_title + "</a></li>");
 	});
 
@@ -68,8 +73,12 @@ $(function(){
 //		$('#page').remove();
 
 		$.each(demo_content[module].pages, function(img_name, link_title) {
-			var is_active = (img_name == page) ? ' active ' : '';
-			$("#subnav ul").append("<li><a class='page" + is_active + "' href='#" + demo_tag + "' data-module='" + module + "' data-page='" + img_name + "'>" + link_title + "&nbsp;<i class='fa fa-chevron-right'></i> </a></li>");
+			if (img_name.match(/^section/)) {
+				$("#subnav ul").append("<li class='section'>" + link_title + "</li>");
+			} else {
+				var is_active = (img_name == page) ? ' active ' : '';
+				$("#subnav ul").append("<li><a class='page" + is_active + "' href='#" + demo_tag + "' data-module='" + module + "' data-page='" + img_name + "'>" + link_title + "&nbsp;<i class='fa fa-chevron-right'></i> </a></li>");
+			}
 		});
 
 		// animate
@@ -116,7 +125,12 @@ $(function(){
 		$('aside h1 a').html(""); // clear linkback
 		$('h3').text(""); // clear module heading
 		$.each(modules, function(module_tag, module_title) {
-			var default_page = Object.keys(demo_content[module_tag].pages)[0];
+			for (i = 0; i < Object.keys(demo_content[module_tag].pages).length; i++) {
+				if (!Object.keys(demo_content[module_tag].pages)[i].match(/^section/)) {
+					var default_page = Object.keys(demo_content[module_tag].pages)[i];
+					break;
+				}
+			}
 			$("#subnav ul").append("<li><a class='launch' href='#" + demo_tag + "' data-module='" + module_tag + "' data-default_page='" + default_page + "'>" + module_title + "</a></li>");
 		});
 		$('#gs_logo').hide();

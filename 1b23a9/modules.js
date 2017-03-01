@@ -12,6 +12,71 @@ var demo_content = {
 			"overview-case-studies": "Case Studies"
 		}
 	},
+
+	"roadmap-products": {
+		"title": "Products on Roadmap",
+		"pages": {
+
+			"section-1": "Mentoring",
+
+			"mentor-enters": "Mentor Enters the Platform", // (page 3 of pdf)
+			"mentor-registers": "Mentor Registers", // (page 4 of pdf)
+			"mentor-pending-profile": "Mentor Profile is Pending", // (page 5 of pdf)
+			"mentor-approved": "Mentor is Approved &amp; Listed", // (page 11 of pdf)
+			"mentor-edits-profile": "Mentor Edits Own Profile", // [NEW PAGE?]
+
+			"mentee-enters": "Mentee Enters the Platform", // (page 9 of pdf)
+			"mentee-searches": "Mentee Searches Mentors", // (page 11 of the pdf)
+			"mentee-sends-request": "Mentee Sends Mentoring Request", // (page 12 of pdf)
+			"mentee-request-pending": "Mentee Request is Pending", // (page 13 of the pdf)
+			"mentee-connections": "Mentee Sees Connections", // (older connections are listed there as well) [NEW PAGE?]
+
+			"mentor-sees-request": "Mentor Sees the Request", // (page 16 of pdf)
+			"mentor-sends-message": "Mentor Sends Message to Mentee", // (page 19 of pdf)
+			"mentee-replies": "Mentees Replies to Message", // (page 23 of pdf)
+			"mentor-approves": "Mentor Approves Connection", // (page 32 of pdf)
+			"mentor-sees-connections": "Mentor Sees Connections", // (2 current, 1 past connection) [NEW PAGE?]
+
+			"admin-mentor-list": "Admin Views Mentor List", // (page 49 of pdf)
+			"admin-mentee-list": "Admin Views Mentee List", // (page 53 of pdf)
+			"admin-removes-mentor": "Admin Removes Mentor", // (page 51 of the pdf)
+			"admin-messages-mentor-mentee": "Admin Messages Mentor &amp; Mentee", // (page 45 of the pdf)
+
+			"section-2": "Discussion Forums",
+
+			"forums-browse": "Browse &amp; Search Forums",
+			"forums-discussion-detail": "Engage In Open Discussion",
+
+			"section-3": "Interview Setup",
+
+			"admin-room-setup": "Admin Room Setup",
+			"employer-apply-to-interview": "Employer Apply to Interview",
+			"admin-assign-rooms": "Admin Assign Rooms",
+			"employer-setup-interview-slots": "Employer Setup Interview Slots",
+			"student-apply-for-interviews": "Student Apply for Interviews",
+			"employer-review-applicants": "Employer Review Applicants",
+			"student-books-interview": "Student Books Interview",
+
+			"section-4": "Groups",
+
+			"group-listing": "Group Listing",
+			"group-profile": "Group Profile",
+			"group-members": "Group Members",
+
+			"section-4": "Resources",
+
+			"create-resource-section": "Admin Create Resource Section",
+			"empty-resource-section": "Admin Resource Section Ready",
+			"create-resource": "Admin Create Resource",
+			"preview-resource": "Preview Resource",
+			"admin-resources-listing": "Admin Resources Listing",
+			"student-resources-listing": "Student Resources Listing"
+
+		}
+	},
+
+
+
 	"pwc-overview": {
 		"title": "Overview",
 		"pages": {
@@ -160,6 +225,9 @@ var demo_content = {
 
 		}
 	},
+
+
+
 	"pwc-community": {
 		"title": "Community",
 		"pages": {
@@ -379,6 +447,118 @@ var demo_content = {
 			"group-listing": "Group Listing",
 			"group-profile": "Group Profile",
 			"group-members": "Group Members"
+		}
+	},
+
+	// Enterprise Demo
+	"c-overview": {
+		"title": "Overview",
+		"pages": {
+			"c-overview-cover": "Welcome",
+			"c-overview-competition": "Competitive Landscape",
+			"c-overview-need": "New Needs",
+			"c-overview-extended-enterprise": "Extended Enterprise",
+			"c-overview-engagement-network": "A Tenlegs Network",
+			"c-overview-why-us": "Why Us",
+			"c-overview-modular-platform": "Modular Platform",
+			"c-overview-current-clients": "Notable Clients",
+			"c-overview-results": "Significant Metrics",
+			"c-overview-takeaways": "Key Takeaways"
+		}
+	},
+	"c-jumpstart": {
+		"title": "Jumpstart Your Network",
+		"pages": {
+			"c-overview-welcome": "Network Welcome",
+			"c-overview-home": "Network Home",
+			"c-jumpstart-profile-initial": "Base Profile",
+			"c-jumpstart-onboarding-email": "Onboard Alumni",
+			"c-jumpstart-connect-linkedin": "Connect LinkedIn",
+			"c-jumpstart-incremental-data": "Prompt for Additional Info",
+			"c-jumpstart-profile-updated": "Profile Updated in Directory"
+		}
+	},
+	"c-data": {
+		"title": "Keep Data Current",
+		"pages": {
+			"c-data-linkedin-update": "LinkedIn Position Updated",
+			"c-data-linkedin-sync": "Position Updated Automatically",
+			"c-email-digest": "Alumni Prompted to Update"
+		}
+	},
+	"c-engagement": {
+		"title": "Incentivize Engagement",
+		"pages": {
+
+			"section-1": "Peer Work Marketplace",
+
+			"c-engagement-jobs-listing": "Alumni View Jobs",
+			"c-engagement-jobs-form": "Alumni Post Jobs",
+			"c-engagement-jobs-pending": "Admin Approves Job Post",
+			"c-email-digest": "Job Notifications in Email",
+			"c-engagement-jobs-detail": "Job Detail",
+
+			"section-2": "Alumni Directory Access",
+
+			"c-engagement-directory": "Alumni Directory",
+			"c-engagement-search": "Directory Search",
+			"c-engagement-messaging": "Peer-to-Peer Contact",
+
+			"section-3": "Firm Publications",
+
+			"c-engagement-ic-listing": "Publication Listing",
+			"c-engagement-ic-admin-listing": "Admin Publications",
+			"c-engagement-ic-create-section": "Create Publication Section",
+			"c-engagement-ic-create": "Create Publication Item",
+
+			"section-4": "Alumni Events",
+
+			"c-engagement-events-listing": "Community Event Listing",
+			"c-engagement-events-create": "Admin Creates an Event",
+			"c-email-digest": "Event Email Notifications",
+			"c-engagement-events-detail": "Community Event Detail",
+			"c-engagement-events-admin-detail": "Admin Event Detail"
+
+		}
+	},
+	"c-sales": {
+		"title": "Increase Sales Effectiveness",
+		"pages": {
+			"c-sales-directory": "Enhanced Directory",
+			"c-sales-search": "Perform Basic Search",
+			"c-sales-filters": "Apply Filters",
+			"c-sales-messaging": "Reach Out To Contacts",
+			"c-sales-labels": "Add Labels To Contacts"
+		}
+	},
+	"c-talent": {
+		"title": "Extend Talent Network",
+		"pages": {
+			"c-talent-job-form": "You Post Job",
+			"c-email-digest": "Automate Sending to Alumni",
+			"c-overview-fit": "The Right Fit",
+			"c-overview-no-hassle": "No-Hassle Staffing"
+		}
+	},
+	"c-mentoring": {
+		"title": "Mentoring",
+		"pages": {
+			"c-mentoring-mentor-registers": "Mentor Registers",
+			"c-mentoring-listing": "Mentor Listing",
+			"c-mentoring-request-pending": "Pending Mentor Request",
+			"c-mentoring-connections": "Mentees Connections",
+			"c-mentoring-conversation": "Mentoring Conversation",
+			"c-mentoring-admin-mentor-list": "Admin Views Mentor List"
+		}
+	},
+	"c-admin": {
+		"title": "Data &amp; Analytics",
+		"pages": {
+			"c-admin-dashboard": "Admin Dashboard",
+			"c-admin-user-listing": "User Management",
+			"c-admin-announcements": "Announcements",
+			"c-admin-user-profile": "Admin User Profile",
+			"c-admin-custom-reports": "Admin Custom Reports"
 		}
 	}
 };
