@@ -99,9 +99,11 @@ var demo_content = {
 	"experiential-learning": {
 		"title": "Experiential Learning",
 		"pages": {
-			"ela-listing": "Learning Agreements",
-			"ela-flags-and-notes": "Learning Agreement Flags &amp; Notes",
-			"ela-detail": "Learning Agreement Detail"
+			"student-ela-form": "Student ELA Form",
+			"admin-ela-listing": "Admin ELA Listing",
+			"admin-ela-flags-and-notes": "Admin ELA Flags &amp; Notes",
+			"admin-ela-detail": "Admin ELA Detail",
+			"employer-ela-evaluation-form": "Employer Experience Evaluation"
 		}
 	},
 	"network-events-management": {
