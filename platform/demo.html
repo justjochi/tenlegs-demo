@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<title>Tenlegs Demo</title>
+	<meta name="generator" content="BBEdit 10.5" />
+<script charset="UTF-8" type="text/javascript" src="jquery-1.11.0.min.js"></script>
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,700' rel='stylesheet' type='text/css'>
+<script src="http://code.jquery.com/ui/1.11.4/jquery-ui.js"></script>
+<link rel="stylesheet" type="text/css" href="css/font-awesome.css" />
+
+<style>
+
+</style>
+<link rel="stylesheet" type="text/css" href="pnp.css" />
+
+<!-- // Load data -->
+<script type="text/javascript" src="modules.js"></script>
+<script type="text/javascript" src="demos.js"></script>
+
+<script type="text/javascript">
+
+// Initialize globals
+var demo_tag = (window.location.hash.substr(1)) ? window.location.hash.substr(1) : "";
+var demo_title = launcher[demo_tag].demo_title;
+var demo_root = launcher[demo_tag].root_name;
+var modules = launcher[demo_tag].modules;
+var default_page;
+
+$(function(){
+
+	// Set up Launcher View
+	$('#gs_logo').hide();
+	if (launcher[demo_tag].is_school) {
+		$('#school_logo').append('<img src="images/' + demo_root + '-logo.png" alt="' + launcher[demo_tag].long_name + '">');
+	}
+	$('#launcher header .demo_title').text(demo_title);
+
+
+	$.each(modules, function(module_tag, module_title) {
+		if (module_tag.match(/^section/)) {
+			$("#subnav ul").append("<li class='section'>" + module_title + "</li>");
+		} else {
+			var demo_modules = demo_content[module_tag].pages;
+			var module_keys = Object.keys(demo_modules);
+			default_page = module_keys[0];
+			$("#subnav ul").append("<li><a class='launch' href='#" + demo_tag + "' data-module='" + module_tag + "' data-default_page='" + default_page + "'>" + module_title + "</a></li>");
+		}
+	});
+
+	$('#overlay_logo').attr('src', 'images/' + demo_root + '-logo.png');
+
+	// Make leftnav resizable by user
+	// $('section').resizable({handles: "w"});
+	// $('section').resize(function() {
+	//	$('aside').width($('demo_content').width()-$('section').width());
+	// });
+
+	// Interactions
+	$('aside').on('click', 'a.launch', function() {
+
+		var link_data = $(this).data();
+		var module = link_data.module;
+		var page = link_data.default_page;
+
+		$('#gs_logo').show();
+		$('#subnav ul').html(''); // clear leftnav
+		$('#subnav ul').removeClass('main');
+		$('aside .demo_title').html(demo_content[module].title);
+		$('.close-section a').html('<i class="fa fa-times"></i>'); /* removed: <span class="demo_title">' + demo_title + '</span>' */
+		$('.close-section a').attr('href','#' + demo_tag);
+		$('.inner').css('background-color','#fff').fadeIn();
+
+		$.each(demo_content[module].pages, function(img_name, link_title) {
+			if (img_name.match(/^section/)) {
+				$("#subnav ul").append("<li class='section'>" + link_title + "</li>");
+			} else {
+				var is_active = (img_name == page) ? ' active ' : '';
+				$("#subnav ul").append("<li><a class='page" + is_active + "' href='#" + demo_tag + "' data-module='" + module + "' data-page='" + img_name + "'><i class='fa fa-chevron-left'></i>" + link_title + "</a></li>");
+			}
+		});
+
+		// animate
+		/*
+		$('#launcher').animate({
+			left: "-80%",
+			right: "100%"
+		},500);
+		*/
+
+		$('aside').fadeIn(500);
+		$('section').fadeOut(500);
+		$('#page').fadeOut('slow', function() {
+			$('#page').attr('src',"images/" + page + ".png").attr('data-page', page);
+		}).fadeIn('slow');
+
+
+	});
+
+	$('aside').on('click', 'a.page', function() {
+		$('a.page').removeClass('active');
+		var page_data = $(this).data();
+		var module = page_data.module;
+		var page = page_data.page;
+
+		// animate
+//		$('#page').attr('src', 'images/' + page + '.png');
+//		$('.page-image').fadeOut('slow');
+//		$('#page').remove();
+		$('.inner').css('background-color','#fff');
+		$('#page').fadeOut('slow', function() {
+			$('#page').attr('src',"images/" + page + ".png").attr('data-page', page);
+		}).fadeIn('slow');
+
+		$(this).addClass('active');
+
+	});
+
+	$(document).keyup(function(e){
+
+		if(e.keyCode === 27) {
+			returnToDashboard();
+		}
+	});
+	$('aside').on('click', '.close-section a', function() {
+		returnToDashboard();
+	});
+});
+
+function returnToDashboard() {
+
+	$("#subnav ul").html(""); // clear leftnav
+	$('aside .demo_title').html(""); // clear linkback
+	$('.close-section a').html(""); // clear linkback
+	$.each(modules, function(module_tag, module_title) {
+		if (module_tag.match(/^section/)) {
+			$("#subnav ul").append("<li class='section'>" + module_title + "</li>");
+		} else {
+			var demo_modules = demo_content[module_tag].pages;
+			var module_keys = Object.keys(demo_modules);
+
+			// WARNING: THIS IS GOING TO BREAK IF YOU USE SECTIONS!!!!
+			default_page = module_keys[0];
+			$("#subnav ul").append("<li><a class='launch' href='#" + demo_tag + "' data-module='" + module_tag + "' data-default_page='" + default_page + "'>" + module_title + "</a></li>");
+		}
+	});
+	$('#gs_logo').fadeOut();
+
+	// animate
+
+	/*
+	$('#launcher').animate({
+		left: 0,
+		right: "20%"
+	},500);
+	*/
+	$('aside').fadeIn(500);
+	$('section').fadeIn(500);
+	$('#subnav ul').addClass("main");
+	$('.inner').css('background-color','transparent').fadeOut();
+	$('#page').fadeOut('slow', function() {
+		$('#page').attr('src',"images/transparent.gif");
+	}).fadeIn('slow');
+
+}
+</script>
+
+</head>
+<body>
+
+	<div id="launcher">
+		<header>
+			<h1>
+				<img src="images/tenlegs-logo-600.png" alt="Tenlegs"/><br>
+				<div class="demo_title"></div>
+			</h1>
+		</header>
+		<div class="inner">
+			<div class="full-height"></div>
+			<div class="page-image">
+				<img id="page" src="images/transparent.gif" border="0" />
+			</div>
+		</div>
+	</div>
+
+	<div id="demo_content">
+		<aside>
+			<header>
+				<h1 class="demo_title"></h1>
+				<div class="close-section"><a href="#"></a></div>
+			</header>
+			<nav id="subnav">
+				<ul class="main"></ul>
+			</nav>
+			<img id="gs_logo" src="images/tenlegs-logo-gs.png" alt="" />
+		</aside>
+	</div>
+
+</body>
+</html>
