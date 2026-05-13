@@ -63,7 +63,7 @@ var demo_content = {
 			"group-profile": "Group Profile",
 			"group-members": "Group Members",
 
-			"section-4": "Resources",
+			"section-5": "Resources",
 
 			"create-resource-section": "Admin Create Resource Section",
 			"empty-resource-section": "Admin Resource Section Ready",
@@ -192,12 +192,10 @@ var demo_content = {
 	"mentoring": {
 		"title": "Mentoring",
 		"pages": {
-			/*
 			"mentoring-settings": "Mentoring Settings",
 			"mentor-profiles": "Student Requests Mentoring",
 			"mentoring-connections": "Student Views Mentor Connections",
 			"mentoring-discussion": "Student/Mentor Communication",
-			*/
 
 			"mentor-enters": "Mentor Enters the Platform", // (page 3 of pdf)
 			"mentor-registers": "Mentor Registers", // (page 4 of pdf)

@@ -3,3 +3,8 @@ s.sh
 Icon
 */Icon
 */*/Icon
+.DS_Store
+.claude/
+*.zedstate
+_DelSyncFiles/
+*/_DelSyncFiles/

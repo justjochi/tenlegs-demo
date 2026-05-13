@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<title>Tenlegs Demo</title>
+	<meta name="generator" content="BBEdit 10.5" />
+<script charset="UTF-8" type="text/javascript" src="jquery-1.11.0.min.js"></script>
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,700' rel='stylesheet' type='text/css'>
+<link rel="stylesheet" type="text/css" href="css/font-awesome.css?v=1816" />
+
+<style>
+
+</style>
+<link rel="stylesheet" type="text/css" href="pnp.css" />
+
+<!-- // Load data -->
+<script type="text/javascript" src="modules.js"></script>
+<script type="text/javascript" src="demos.js"></script>
+<script type="text/javascript" src="platform-modules.js"></script>
+<script type="text/javascript" src="platform-demos.js"></script>
+<script type="text/javascript" src="bluespace-modules.js"></script>
+<script type="text/javascript" src="bluespace-demos.js"></script>
+<script type="text/javascript" src="modules-later.js"></script>
+<script type="text/javascript" src="demos-later.js"></script>
+
+<script type="text/javascript">
+
+// Initialize globals
+var demo_tag = (window.location.hash.substr(1)) ? window.location.hash.substr(1) : "";
+var demo_config = launcher[demo_tag] || null;
+var demo_title = demo_config ? demo_config.demo_title : "";
+var demo_root = demo_config ? demo_config.root_name : "";
+var modules = demo_config ? demo_config.modules : {};
+var demo_brand_name = demo_config && demo_config.brand_name ? demo_config.brand_name : "Tenlegs";
+var demo_brand_logo = demo_config && demo_config.brand_logo ? demo_config.brand_logo : "tenlegs-logo-600.png";
+var demo_brand_gs_logo = demo_config && demo_config.brand_gs_logo ? demo_config.brand_gs_logo : "tenlegs-logo-gs.png";
+var current_module = "";
+var current_page = "";
+var is_module_view = false;
+
+function isSectionTag(tag) {
+	return !!(tag && tag.match(/^section/));
+}
+
+function getModuleItems(module_tag) {
+	var items = [];
+
+	if (!demo_content[module_tag] || !demo_content[module_tag].pages) {
+		return items;
+	}
+
+	$.each(demo_content[module_tag].pages, function(item_tag, item_title) {
+		items.push({
+			type: isSectionTag(item_tag) ? "section" : "page",
+			key: item_tag,
+			title: item_title
+		});
+	});
+
+	return items;
+}
+
+function getModulePages(module_tag) {
+	var module_pages = [];
+
+	$.each(getModuleItems(module_tag), function(index, item) {
+		if (item.type === "page") {
+			module_pages.push(item.key);
+		}
+	});
+
+	return module_pages;
+}
+
+function getOrderedModules() {
+	var ordered_modules = [];
+
+	$.each(modules, function(module_tag, module_title) {
+		if (isSectionTag(module_tag)) {
+			return true;
+		}
+
+		if (getDefaultPage(module_tag)) {
+			ordered_modules.push(module_tag);
+		}
+	});
+
+	return ordered_modules;
+}
+
+function getModuleSections(module_tag) {
+	var sections = [{
+		key: "__default__",
+		title: "",
+		pages: []
+	}];
+	var current_section = sections[0];
+
+	$.each(getModuleItems(module_tag), function(index, item) {
+		if (item.type === "section") {
+			current_section = {
+				key: item.key,
+				title: item.title,
+				pages: []
+			};
+			sections.push(current_section);
+		} else {
+			current_section.pages.push(item.key);
+		}
+	});
+
+	return $.grep(sections, function(section) {
+		return section.pages.length;
+	});
+}
+
+function getDefaultPage(module_tag) {
+	var module_pages = getModulePages(module_tag);
+	return module_pages.length ? module_pages[0] : "";
+}
+
+function getAdjacentPage(module_tag, page_tag, direction) {
+	var module_pages = getModulePages(module_tag);
+	var current_index = module_pages.indexOf(page_tag);
+	var target_index = current_index + direction;
+	var adjacent_module = "";
+
+	if (current_index === -1) {
+		return null;
+	}
+
+	if (target_index < 0 || target_index >= module_pages.length) {
+		adjacent_module = getAdjacentModule(module_tag, direction);
+
+		if (!adjacent_module) {
+			return null;
+		}
+
+		return {
+			module: adjacent_module,
+			page: direction < 0 ? getLastPage(adjacent_module) : getDefaultPage(adjacent_module)
+		};
+	}
+
+	return {
+		module: module_tag,
+		page: module_pages[target_index]
+	};
+}
+
+function getLastPage(module_tag) {
+	var module_pages = getModulePages(module_tag);
+	return module_pages.length ? module_pages[module_pages.length - 1] : "";
+}
+
+function getAdjacentModule(module_tag, direction) {
+	var ordered_modules = getOrderedModules();
+	var current_index = ordered_modules.indexOf(module_tag);
+	var target_index = current_index + direction;
+
+	if (current_index === -1 || target_index < 0 || target_index >= ordered_modules.length) {
+		return "";
+	}
+
+	return ordered_modules[target_index];
+}
+
+function getModuleTarget(module_tag) {
+	if (!module_tag) {
+		return null;
+	}
+
+	return {
+		module: module_tag,
+		page: getDefaultPage(module_tag)
+	};
+}
+
+function renderLauncherModules() {
+	$("#subnav ul").html("");
+
+	$.each(modules, function(module_tag, module_title) {
+		if (module_tag.match(/^section/)) {
+			$("#subnav ul").append("<li class='section'>" + module_title + "</li>");
+			return true;
+		}
+
+		var default_page = getDefaultPage(module_tag);
+
+		if (!default_page) {
+			return true;
+		}
+
+		$("#subnav ul").append("<li><a class='launch' href='#" + demo_tag + "' data-module='" + module_tag + "' data-default_page='" + default_page + "'>" + module_title + "</a></li>");
+	});
+}
+
+function renderModulePages(module, page) {
+	$("#subnav ul").html("");
+
+	$.each(getModuleItems(module), function(index, item) {
+		if (item.type === "section") {
+			$("#subnav ul").append("<li class='section'>" + item.title + "</li>");
+		} else {
+			var is_active = (item.key == page) ? " active " : "";
+			$("#subnav ul").append("<li><a class='page" + is_active + "' href='#" + demo_tag + "' data-module='" + module + "' data-page='" + item.key + "'>" + item.title + "&nbsp;<i class='fa fa-chevron-right'></i> </a></li>");
+		}
+	});
+}
+
+function setPageImage(page) {
+	var $current_page = $('#page');
+	var $next_page = $('<img id="page" class="page" src="images/' + page + '.png" alt="" />').hide();
+	var transition_speed = 250;
+
+	$current_page.stop(true, true).fadeOut(transition_speed, function() {
+		$current_page.replaceWith($next_page);
+		$next_page.fadeIn(transition_speed);
+	});
+}
+
+function updateModuleView(module, page) {
+	current_module = module;
+	current_page = page;
+	$('#gs_logo').show();
+	$('aside h1 a').html('<i class="fa fa-angle-left"></i> <span class="demo_title">' + demo_title + '</span>');
+	$('aside h1 a').attr('href','#' + demo_tag);
+	$('h3').html(demo_content[module].title);
+	renderModulePages(module, page);
+	$('#site_nav').attr('src', 'images/nav.png');
+	setPageImage(page);
+}
+
+function openModule(module, page) {
+	if (!module || !page || !demo_content[module]) {
+		return false;
+	}
+
+	updateModuleView(module, page);
+
+	if (!is_module_view) {
+		$('#launcher').animate({
+			left: "-80%",
+			right: "100%"
+		},500);
+		$('aside').animate({
+			left: "0"
+		},500);
+		$('section').animate({
+			left: "20%",
+			right: 0
+		},500);
+	}
+
+	is_module_view = true;
+	return true;
+}
+
+function returnToLauncher() {
+	current_module = "";
+	current_page = "";
+	is_module_view = false;
+	$('#page').fadeOut();
+	$('aside h1 a').html("");
+	$('h3').text("");
+	renderLauncherModules();
+	$('#gs_logo').hide();
+
+	$('#launcher').animate({
+		left: 0,
+		right: "20%"
+	},500);
+	$('aside').animate({
+		left: "80%"
+	},500);
+	$('section').animate({
+		left: "100%",
+		right: "-80%"
+	},500);
+}
+
+function shouldIgnoreKeyboardEvent(event) {
+	var target = event.target || event.srcElement;
+	var tag_name = target && target.tagName ? target.tagName.toLowerCase() : "";
+
+	return tag_name === "input" || tag_name === "textarea" || tag_name === "select" || $(target).is('[contenteditable="true"]');
+}
+
+function handleKeyboardNavigation(event) {
+	var target = null;
+
+	if (!is_module_view || shouldIgnoreKeyboardEvent(event)) {
+		return;
+	}
+
+	if (event.which === 27) {
+		event.preventDefault();
+		returnToLauncher();
+		return;
+	} else if (event.which === 37) {
+		target = getAdjacentPage(current_module, current_page, -1);
+	} else if (event.which === 39) {
+		target = getAdjacentPage(current_module, current_page, 1);
+	} else if (event.which === 38) {
+		target = getModuleTarget(getAdjacentModule(current_module, -1));
+	} else if (event.which === 40) {
+		target = getModuleTarget(getAdjacentModule(current_module, 1));
+	}
+
+	if (!target || !target.module || !target.page) {
+		return;
+	}
+
+	event.preventDefault();
+	openModule(target.module, target.page);
+}
+
+$(function(){
+	if (!demo_config) {
+		window.location.replace('demo-launcher.html');
+		return;
+	}
+
+	// Set up Launcher View
+	$('#brand_logo').attr('src', 'images/' + demo_brand_logo).attr('alt', demo_brand_name);
+	$('#gs_logo').attr('src', 'images/' + demo_brand_gs_logo).attr('alt', demo_brand_name);
+	$('#gs_logo').hide();
+	$('#school_logo').html("");
+	if (demo_config.is_school) {
+		$('#school_logo').append('<img src="images/' + demo_root + '-logo.png" alt="' + demo_config.long_name + '">');
+	}
+	$('#launcher header .demo_title').text(demo_title);
+	$('#launcher_linkback').attr('href', '#' + demo_tag);
+	$('aside h1 a').html("");
+	renderLauncherModules();
+
+	$('#overlay_logo').attr('src', 'images/' + demo_root + '-logo.png');
+
+	// Make leftnav resizable by user
+	// $('section').resizable({handles: "w"});
+	// $('section').resize(function() {
+	//	$('aside').width($('demo_content').width()-$('section').width());
+	// });
+
+	// Interactions
+	$('aside').on('click', 'a.launch', function() {
+		var link_data = $(this).data();
+		var module = link_data.module;
+		var page = link_data.default_page;
+
+		openModule(module, page);
+		return false;
+	});
+
+	$('aside').on('click', 'a.page', function() {
+		var page_data = $(this).data();
+		var module = page_data.module;
+		var page = page_data.page;
+
+		openModule(module, page);
+		return false;
+	});
+
+	$('aside').on('click', 'a#launcher_linkback', function() {
+		returnToLauncher();
+		return false;
+	});
+
+	$(document).on('keydown', handleKeyboardNavigation);
+
+});
+
+</script>
+
+</head>
+<body>
+
+	<div id="launcher">
+		<header>
+			<h1>
+				<img id="brand_logo" src="images/tenlegs-logo-600.png" alt="Tenlegs"/><br>
+				<div id="school_logo"></div>
+				<span class="demo_title"></span>
+			</h1>
+		</header>
+	</div>
+
+	<div id="demo_content">
+		<aside>
+			<header><h1><a href="#" id="launcher_linkback"><span class="demo_title"></span></a></h1></header>
+			<nav id="subnav">
+				<h3></h3>
+				<ul></ul>
+			</nav>
+			<img id="gs_logo" src="images/tenlegs-logo-gs.png" alt="" />
+		</aside>
+		<section>
+			<div class="inner">
+			<div class="full-height"></div>
+			<div class="page-image">
+				<!-- <img id="site_nav" src="images/transparent.gif" border="0" />
+				<div id="logo_container">
+					<img id="overlay_logo" src="images/transparent.gif" border="0" />
+				</div>
+				-->
+				<img id="page" src="images/transparent.gif" border="0" />
+			</div>
+			</div>
+		</section>
+	</div>
+
+</body>
+</html>
