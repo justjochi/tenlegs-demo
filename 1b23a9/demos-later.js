@@ -68,6 +68,34 @@
 		"v2-experience-learning": "Experience Learning"
 	});
 
+	launcher["portfolio-showcase"] = $.extend({}, cloneSettings(), {
+		"demo_title": "Portfolio Showcase",
+		"modules": {
+			"section-1": "Community &amp; Engagement",
+			"overview": "Overview",
+			"student-community": "Student Community",
+			"showcase-parent-portal": "Parent Portal",
+			"showcase-alumni-relations": "Alumni Relations",
+			"mentoring": "Mentoring",
+			"discussion-forums": "Discussion Forums",
+			"bulletin-board": "Bulletin Board",
+			"v2-groups": "Groups",
+			"v2-project-engagement": "Collaboration",
+
+			"section-2": "Career Services",
+			"employer-management": "Employer Management",
+			"job-board": "Job Board",
+			"career-counseling": "Career Advising",
+			"showcase-experience-learning": "Experience Learning",
+			"v2-network-events-management": "Events Management",
+			"showcase-interviews": "Interviews",
+			"career-services-resources": "Career Resources",
+
+			"section-3": "Administration",
+			"showcase-admin-management": "Administrative Management"
+		}
+	});
+
 	addBluespaceDemo("b1056ace");
 	addBluespaceDemo("b1056ac2");
 })();
